@@ -50,16 +50,16 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ## Captures
 
 ### Terminal CMD
-![CMD](captures/01_cmd.png)
+![CMD](captures/01_cmd/2.png)
 
 ### Git Bash
-![Git Bash](captures/02_gitbash.png)
+![Git Bash](captures/02_gitbash/3.png)
 
 ### Dépôt GitHub
 ![GitHub](captures/03_github.png)
 
 ### Python : hello.py
-![hello.py](captures/04_python_hello.png)
+![hello.py](captures/04_python_hello/1.png)
 
 ### Python : ventes.py
 ![ventes.py](captures/05_python_ventes.png)
